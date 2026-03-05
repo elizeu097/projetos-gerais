@@ -1,0 +1,39 @@
+# --- EXERCÍCIO 01: OPERADORA DE TELEFONIA --- 
+print("--- 01 Cáculo de Telefone ---")
+minutos = int(input("Digite a quantidade de minutos: "))
+
+conta = 50.0
+if minutos > 100:
+    conta += (minutos - 100) * 2.0
+
+print(f"Valor a pagar: R$ {conta:.2f}\n")
+
+# --- EXERCÍCIO 02 e 04: CÁLCULO DE TROCO ---
+print("--- 02/04 ) Cálculo de Troco ---")
+preco_unitario = float(input("Preço unitário do produto"))
+quantidade = int(input("Quantidade comprada: "))
+dinheiro_recebido = float(input("Dinheiro recebido: "))
+
+total = preco_unitario * quantidade
+
+if dinheiro_recebido >= total:
+    troco = dinheiro_recebido - total
+    print(f"TROCO = {troco:.2f}n")
+else:
+    falta = total - dinheiro_recebido
+    print(f"DINHEIRO INSUFICIENTE. FALTAM {falta:.2f} REAIS\n")
+
+# --- EXERCÍCIO 03: MENOR DE TRÊS NÚMEROS ---
+print("--- 03) Menor de Três ---")
+a = int(input("Primeiro valor: "))
+b = int(input("Segundo valor: "))
+c = int(input("Terceiro valor: "))
+
+if a<= b and a <= c:
+    menor = a
+elif b <= c:
+    menor = b
+else:
+    menor = c
+
+print(f"MENOR ={menor}")
